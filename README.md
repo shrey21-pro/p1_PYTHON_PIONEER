@@ -1,2 +1,7 @@
-# p1_PYTHON_PIONEER
-unit1
+# Python Pioneer Quiz
+
+SHRIYANSH ANIL GULAVE - 2126UDSM1083
+
+```
+python quiz_game.py
+```
